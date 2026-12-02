@@ -6,7 +6,11 @@
         static void Main()
         {
             ApplicationConfiguration.Initialize();
-            Application.Run(new Form1());
+            using (var login = new FormLogin())
+            {
+                if (login.ShowDialog() == DialogResult.OK)
+                    Application.Run(new FormMain());
+            }
         }
     }
 }
