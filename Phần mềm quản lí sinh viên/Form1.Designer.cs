@@ -36,10 +36,10 @@
             // 
             dgvSinhVien.AccessibleName = "";
             dgvSinhVien.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvSinhVien.Location = new Point(51, 25);
+            dgvSinhVien.Location = new Point(0, 2);
             dgvSinhVien.Name = "dgvSinhVien";
             dgvSinhVien.RowHeadersWidth = 51;
-            dgvSinhVien.Size = new Size(702, 383);
+            dgvSinhVien.Size = new Size(972, 497);
             dgvSinhVien.TabIndex = 0;
             dgvSinhVien.CellContentClick += dataGridView1_CellContentClick;
             // 
@@ -47,7 +47,7 @@
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(972, 503);
             Controls.Add(dgvSinhVien);
             Name = "Form1";
             Text = "Form1";
