@@ -15,7 +15,7 @@ Phần mềm desktop quản lý sinh viên viết bằng **C# WinForms** theo m�
 | :-: | :--- | :--- | :--- | :--- | :--- |
 | 1 | Phạm Tuân Phong | 24810310267 | Đăng nhập, phân quyền, đổi mật khẩu, danh mục Khoa và Lớp | `FrmLogin`, `FrmMain`, `FrmDoiMatKhau`, `FrmKhoa`, `FrmLop` | `feature/auth-khoa-lop` |
 | 2 | Lê Trí Thành | 24810310257 | Quản lý sinh viên, kiểm tra dữ liệu nhập | `FrmSinhVien` | `feature/quanly-sinhvien` |
-| 3 | Phạm Hoàng Anh | [Mã sinh viên] | Môn học, nhập điểm, thống kê và xuất Excel | `FrmMonHoc`, `FrmNhapDiem`, `FrmThongKe` | `feature/monhoc-diem-thongke` |
+| 3 | Phạm Hoàng Anh | 24810310201 | Môn học, nhập điểm, thống kê và xuất Excel | `FrmMonHoc`, `FrmNhapDiem`, `FrmThongKe` | `feature/monhoc-diem-thongke` |
 
 ## 🛠️ Công nghệ sử dụng
 
