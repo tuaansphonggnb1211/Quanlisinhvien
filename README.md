@@ -63,7 +63,7 @@ Quanlisinhvien/
 | Vai trò | Quyền hạn |
 | :--- | :--- |
 | `Admin` (Giáo vụ) | Toàn quyền, thấy đầy đủ menu Danh mục (Khoa, Lớp, Môn học) |
-| `User` (Giảng viên) | Chỉ xem thông tin và tra cứu điểm, không thấy menu Danh mục |
+| `User` (Giảng viên / Sinh Viên) | Chỉ xem thông tin và tra cứu điểm, không thấy menu Danh mục |
 
 ### Quy tắc nghiệp vụ
 
